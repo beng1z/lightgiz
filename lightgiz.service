@@ -1,0 +1,17 @@
+[Unit]
+Description=Lightgiz - Ambient Lighting System
+Documentation=https://github.com/lightgiz
+After=network.target
+
+[Service]
+Type=simple
+# User=YOUR_USERNAME_HERE
+# ExecStart=/usr/bin/python3 /path/to/lightgiz/main.py
+# Example:
+# User=deniz
+# ExecStart=/usr/bin/python3 /home/deniz/tuxedo-ambilight/main.py
+User=YOUR_USER
+ExecStart=/usr/bin/python3 /path/to/lightgiz/main.py
+
+[Install]
+WantedBy=multi-user.target

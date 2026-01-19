@@ -1,0 +1,15 @@
+# Lightgiz Requirements
+
+# Core dependencies
+pystray>=0.19.4
+Pillow>=9.0.0
+PyGObject>=3.42.0
+dbus-python>=1.2.18
+
+# Audio-reactive mode
+numpy>=1.21.0
+sounddevice>=0.4.6
+pulsectl>=23.5.0
+
+# Note: GStreamer and PipeWire are system dependencies
+# Install on Fedora: sudo dnf install gstreamer1-plugins-base gstreamer1-plugins-good pipewire-gstreamer

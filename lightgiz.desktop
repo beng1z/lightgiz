@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Lightgiz
+Comment=RGB Lighting Control - Ambilight, Audio Reactive, Effects
+Comment[tr]=RGB Işık Kontrolü - Ambilight, Ses Reaktif, Efektler
+Exec=/usr/bin/python3 /path/to/lightgiz/main.py
+Icon=preferences-desktop-display
+Terminal=false
+Type=Application
+Categories=Utility;Settings;
+Keywords=ambilight;rgb;lighting;keyboard;wiz;
+StartupNotify=true
+StartupWMClass=lightgiz

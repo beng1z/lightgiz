@@ -1,0 +1,168 @@
+{
+    "mode": "static",
+    "keyboard_enabled": true,
+    "keyboard_brightness": 1.0,
+    "static_colors_keyboard": [
+        [
+            255,
+            0,
+            0
+        ],
+        [
+            255,
+            0,
+            0
+        ],
+        [
+            255,
+            0,
+            0
+        ],
+        [
+            255,
+            0,
+            0
+        ]
+    ],
+    "wiz_enabled": true,
+    "wiz_ip": "192.168.1.X",
+    "static_color_wiz": [
+        255,
+        0,
+        0
+    ],
+    "wiz_dynamic_brightness": true,
+    "wiz_brightness_multiplier": 0.2,
+    "wiz_min_brightness": 0,
+    "wiz_max_brightness": 100,
+    "wiz_static_brightness": 80,
+    "smoothing": 0.15,
+    "brightness": 1.0,
+    "saturation_boost": 1.2,
+    "black_threshold": 15,
+    "audio_mode": "spectrum",
+    "audio_sensitivity": 1.0,
+    "audio_min_brightness_keyboard": 0.1,
+    "audio_max_brightness_keyboard": 1.0,
+    "audio_brightness_multiplier_keyboard": 1.0,
+    "audio_min_brightness_wiz": 0.1,
+    "audio_max_brightness_wiz": 1.0,
+    "audio_brightness_multiplier_wiz": 1.0,
+    "audio_device": null,
+    "audio_source_type": "monitor",
+    "audio_beat_threshold": 1.5,
+    "audio_smoothing": 0.3,
+    "audio_reaction_speed": "medium",
+    "audio_fade_speed": 0.15,
+    "audio_bass_color": [
+        255,
+        0,
+        0
+    ],
+    "audio_bass_use_beat_flash": true,
+    "audio_bass_intensity": 1.0,
+    "audio_spectrum_bass_color": [
+        255,
+        50,
+        0
+    ],
+    "audio_spectrum_lowmid_color": [
+        255,
+        200,
+        0
+    ],
+    "audio_spectrum_midhigh_color": [
+        0,
+        200,
+        255
+    ],
+    "audio_spectrum_high_color": [
+        150,
+        0,
+        255
+    ],
+    "audio_spectrum_style": "zones",
+    "audio_adaptive_cool_color": [
+        0,
+        100,
+        255
+    ],
+    "audio_adaptive_warm_color": [
+        255,
+        50,
+        0
+    ],
+    "audio_adaptive_beat_flash": true,
+    "audio_adaptive_color_range": 1.0,
+    "audio_strobe_color": [
+        255,
+        255,
+        255
+    ],
+    "audio_strobe_duration": 0.08,
+    "audio_strobe_cooldown": 0.1,
+    "audio_color_fade_start": [
+        0,
+        0,
+        255
+    ],
+    "audio_color_fade_end": [
+        255,
+        0,
+        0
+    ],
+    "audio_color_fade_mode": "energy",
+    "audio_vu_direction": "left",
+    "audio_vu_color_low": [
+        0,
+        255,
+        0
+    ],
+    "audio_vu_color_mid": [
+        255,
+        255,
+        0
+    ],
+    "audio_vu_color_high": [
+        255,
+        0,
+        0
+    ],
+    "audio_rainbow_speed": 1.0,
+    "audio_rainbow_energy_response": 0.5,
+    "audio_dual_color_1": [
+        255,
+        0,
+        0
+    ],
+    "audio_dual_color_2": [
+        0,
+        0,
+        255
+    ],
+    "audio_dual_switch_mode": "beat",
+    "audio_freq_bass_color": [
+        255,
+        50,
+        0
+    ],
+    "audio_freq_treble_color": [
+        0,
+        200,
+        255
+    ],
+    "audio_freq_bass_zones": 2,
+    "audio_freq_mix_mode": "split",
+    "effect_type": "rainbow",
+    "effect_speed": 1.0,
+    "effect_color": [
+        255,
+        0,
+        0
+    ],
+    "tray_icon_style": "bulb",
+    "tray_icon_color": "auto",
+    "tray_icon_size": 64,
+    "tray_icon_show_mode_color": true,
+    "user_schemas": {}
+}

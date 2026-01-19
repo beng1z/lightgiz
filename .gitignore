@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+lightgiz.log
+.agent/
+.vscode/
+config.json
+.DS_Store
